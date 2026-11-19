@@ -19,6 +19,16 @@ function SoundDesign() {
                         <p>Remake of Genshin Impact sound design</p>
                     </div>
 
+                    {/* Crystal Attack */}
+                    <div className="sd-card">
+                        <PortfolioVideo className="sd-video" controls playsInline preload="metadata" aria-label="Crystal Attack sound design">
+                            <source src="/videoSoundDesin/GAME/Crystal_ATTACK%20video%20IG%20by%20dmara_w.mp4" type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </PortfolioVideo>
+                        <h3>Crystal Attack</h3>
+                        <p>Sound design for Crystal Attack</p>
+                    </div>
+
                     <div className="sd-card">
                         <PortfolioVideo className="sd-video" controls playsInline preload="metadata" aria-label="I Am Atomic - Sound Redesign">
                             <source src="/videoSoundDesin/GAME/I%20Am%20Atomic%20-%20Sound%20Redesign.mp4" type="video/mp4" />
