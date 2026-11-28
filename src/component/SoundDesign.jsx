@@ -29,6 +29,16 @@ function SoundDesign() {
                         <p>Sound design for Crystal Attack</p>
                     </div>
 
+                    {/* Ice Attack */}
+                    <div className="sd-card">
+                        <PortfolioVideo className="sd-video" controls playsInline preload="metadata" aria-label="Ice Attack sound design">
+                            <source src="/videoSoundDesin/GAME/Ice%20Attack.mp4" type="video/mp4" />
+                            Your browser does not support the video tag.
+                        </PortfolioVideo>
+                        <h3>Ice Attack</h3>
+                        <p>Sound design for Ice Attack</p>
+                    </div>
+
                     <div className="sd-card">
                         <PortfolioVideo className="sd-video" controls playsInline preload="metadata" aria-label="I Am Atomic - Sound Redesign">
                             <source src="/videoSoundDesin/GAME/I%20Am%20Atomic%20-%20Sound%20Redesign.mp4" type="video/mp4" />
